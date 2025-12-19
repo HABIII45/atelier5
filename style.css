@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: #fff;
+}
+header{
+   padding:  20px 8%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 100%;
+
+}
+section{
+    padding: 70px 8%;
+}
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+.logo-div{
+    width: 30%;
+   
+}
+.logo span{
+    color: chartreuse;
+}
+ul{
+    display: flex; /* aligne les elements de la liste horizontalement*/
+    justify-content: center;
+    /*background-color: rgba(233, 13, 13, 0.096);*/
+    width: 40%;
+    list-style: none; /* enleve les puces sur les listes*/
+
+}
+ul li{
+    padding: 10px 25px; /*augmente la taille des elments de la liste  aussi permet aux elements de la liste de se détacher */
+    
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+    font-size: 14px;
+}
+ul li a:hover{
+    background-color: rgb(51, 184, 11);
+    padding: 15px;
+    color: #000;
+    font-weight: bold;
+    border-radius: 20px;
+}
+.btn-header{
+    width: 30%;
+    display: flex;
+    justify-content: end;
+}
+.btn{
+    color: #000;
+    background-color: #f6d238;
+    border: 2px solid #f6d238;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer; /*changer le curseur pour que l utilisateur sache que le bouton est cliquable*/
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+}
+.btn:hover{
+    background-color: #f1f1f1;
+    transform: rotate(5deg);
+}
+.i{
+    margin-right: 5px;
+}
+.home-section{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+}
+.home-section .left{
+    position: relative; /*permet de maintenir l image de ne pas changer de positon qui est fixe*/
+    height: 500px;
+    width: 600px;
+} 
+.home-section .left img{
+    position: absolute;
+    object-fit: cover;
+    border: 8px solid #fff;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1); /*effet  ombre*/
+    border-radius: 2rem;
+
+}
+.home-section .left-image-1{
+    width: 450px;
+    height: 500px;
+    transition: 0.5s;
+}
+.home-section .left-image-1:hover{
+    transform: scale(1.1) rotate(10deg); /*animation*/
+}
+.home-section .left-image-2{
+    width: 350px;
+    height: 350px;
+    top: 150px;
+    left: 250px;
+    transition: 0.5s;
+}
+.home-section .left-image-2:hover{
+    transform: scale(1.1) rotate(-10deg);
+}
+.right{
+    margin-left: 100px;
+    width:  80%;
+    display: flex;
+    flex-direction: column; /*pour aligner les elements comme une colonne*/
+    align-items: center;
+    justify-content: center;
+
+
+}
+.right .text-right{
+    color: #f6d238;
+    font-weight: bold; /* bold met le texte en gras */
+}
+.right h1{
+    margin: 20px 0; /* marge extérier de 20 px de haut en bas et de 0 de gauche a droite*/
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 50px;
+}
+.right p{
+    margin-bottom: 20px;
+    color: #999;
+    
+    font-size: 14px;
+}
+.see-video{
+    border: 0;
+    display: flex;
+    background-color: transparent;
+    align-items: center;
+    cursor: pointer;
+
+}
+.bouttons{
+    display: flex;
+    align-items: center;
+
+}
+.see-video span{
+    margin-left: 25px;
+    font-weight: bold;
+
+}
+.video-bground{
+    margin-left:20px ;
+    background: url(image/img3.jpg);
+    height: 50px;
+    width: 50px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+
+}
+.btn-play{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+    right: -20px;
+    transform: translate(-20%, 50%); /*translation(indique qu on aura un cercle)*/
+
+}
+.btn-play{
+    color: #CF0711;
+
+}
+.desc-button{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+.desc-button .buttons button{
+    background-color: #f6d238;
+    /*border: 0;*/
+    cursor: pointer;
+    border: 2px solid #f6d238;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    color: #000;
+}
+.desc-button .buttons button:hover{
+    background-color: #f1f1f1;
+    transform: rotate(10deg);
+}
+.second{
+    margin-left: 20px;
+}
+.destinations .small-desc{
+    color: #999;
+   width: 60%;
+   font-size: 14px;
+
+}
+.destinations .gallerie .image{
+    width: 24%;
+    height: 350px;
+    border-radius: 1rem;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* avec cela les elements a l intérieur ne depassent pas l image*/
+    position: relative;
+    cursor: pointer;
+    background-color: #fff;
+    padding: 20px;
+}
+.destinations .gallerie .image img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: 1rem;
+    transition: 0.5s;
+
+}
+.destinations .gallerie {
+    display: flex; /*align les elements (ici les photos des pays)*/
+    justify-content: space-between;
+
+
+}
+.destinations .gallerie .description{
+   transform: translateY(350px); /* faire decendre la description de 350px */
+   background: #fff;
+   padding: 20px;
+   text-align: center;
+  
+   transition: 0.5s;
+}
+.destinations .gallerie .description h1{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.destinations .gallerie .description p{
+    font-size: 14px;
+    color: #867d7d;
+}
+.destinations .gallerie .image:hover .description{
+        transform: translateY(-120px);  /*avec le hover on fait remonter de 120px*/
+}
+.destinations .gallerie .image:hover img {
+        transform: translateY(-120px);
+
+
+}
+/* font size pour la taille des textes font family pour la police et text align pour le positionnement*/
+
+.best-trip{
+    display: flex;
+    flex-direction: column; /*display flex et justify-content sont des flex box ,align items ,flex directory et gap permettant d organiser notre code */
+    justify-content: center;
+    align-items: center;
+}
+.box-list{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.box-list .box{
+    width: 32.33%; /*on a 3images donc on fera 100/3 qui donne 32,33*/
+    height: 400px;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+   box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+}
+.box-list .box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* permet a l image de remplir son conteneur*/
+    transition: 0.5s;
+}
+.box-list .box:hover img {
+   transform: scale(2) rotate(10deg); /*donne un effet image agrandi lorqu on met le cursur sur l image*/
+
+}
+.box-list .box .description {
+    position: absolute;
+    bottom: 0;
+    background-color: #fff;
+    padding: 20px;
+    width: 100%;
+    transition: 0.5s;
+
+}
+.box-list .box .description h2 {
+    font-size: 16px;
+    font-weight: 500;
+}
+.rating{
+    color: #e8bf0ad4;
+    margin-top: 5px;
+
+}
+.box-list .box .button-description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.box-list .box .button-description span{
+    font-size: 15px;
+}
+.box-list .box .button-description button{
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid #f6d238;
+    color: #f6d238;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+
+}
+.box-list .box .button-description button:hover{
+    background-color: #f6d238;
+    color: #000;
+}
+.best-trip .titre{
+    text-align: center;
+    font-size: 30px;
+
+}
+.best-trip .small-desc {
+    text-align: center;
+    margin: 30px auto;
+    color: #867d7d;
+    font-size: 14px;
+
+}
+.view-all{
+    margin:50px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.email-trip p{
+    font-size: 14px;
+    color:#867d7d;
+
+}
+
+.together{
+    display: flex;
+    justify-content: space-between;
+}
+.email-trip .together .text {
+    width: 500px;
+
+    
+}
+.input {
+    border: #fff;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.input input {
+    border:  0;
+    padding: 12px;
+    padding-left:20px ;
+    width: 400px;
+    outline: none;
+}
+.form-row{  /*bouton send*/
+     margin:50px ;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+footer{
+    background-color: #fff;
+    border-radius: 60px 60px 0 0;
+    padding: 20px 0;
+    text-align: center;
+}
+footer .right-footer{
+    color: #999
+    
+}
+footer .righ-footert {
+    color: #999;
+    
+}
+footer .right-footer span{
+     color: #f6d238;
+}
